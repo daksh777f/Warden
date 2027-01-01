@@ -96,7 +96,7 @@ export async function GET(_request: Request, context: { params: Promise<{ id: st
     <div class="total"><span>Total</span><span>${formatMoney(invoice.amount, invoice.currency)}</span></div>
 
     <footer>
-      Paid with a single-use network token issued by Prava${purchase?.card_last4 ? ` (••••&nbsp;${escapeHtml(purchase.card_last4)})` : ''}.
+      Paid via Razorpay${purchase?.card_last4 ? ` (••••&nbsp;${escapeHtml(purchase.card_last4)})` : ''}.
       ${purchase?.renewal_date ? `Renews ${formatDate(purchase.renewal_date)}.` : 'No recurring charge.'}
       <br>Approved by ${escapeHtml(billedTo)} · researched and executed by Warden.
     </footer>

@@ -12,8 +12,8 @@ import { formatMoney } from '@/lib/utils';
 // SCOPE, deliberately: this sends the approval request as a text and
 // reacts to a "NO" reply by actually cancelling it — that part is a plain
 // status flip, safe to do from a webhook. It does NOT let a "YES" reply
-// execute the payment. Completing a Prava purchase requires a WebAuthn
-// passkey ceremony in a browser; there is no way to satisfy that from an
+// execute the payment. Completing a Razorpay purchase requires Checkout
+// authorization in a browser; there is no way to satisfy that from an
 // inbound text message, and there shouldn't be — that's what keeps this
 // app from spending money without a human physically present. A "YES"
 // reply gets a link back to the app instead of a silent charge.
@@ -136,6 +136,6 @@ export async function notifyNeedsApp(to: string, approval: Approval): Promise<vo
   const appUrl = process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000';
   await send(
     to,
-    `Almost there — Prava needs your passkey to actually charge the card, and that only works in the app. Open ${appUrl}/chat to finish approving ${approval.vendor} ${approval.plan}.`,
+    `Almost there — Razorpay needs you to authorize the payment, and that only works in the app. Open ${appUrl}/chat to finish approving ${approval.vendor} ${approval.plan}.`,
   );
 }

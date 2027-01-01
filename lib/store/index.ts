@@ -279,7 +279,7 @@ export interface RecordPurchaseInput {
   reasoning: string;
   monthlySaving?: number;
   approvalId?: string;
-  /** Prava session/order identifiers, when a real payment ran. */
+  /** Razorpay session/order identifiers, when a real payment ran. */
   sessionId: string;
   orderId?: string | null;
   txnRefId?: string | null;

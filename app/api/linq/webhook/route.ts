@@ -22,7 +22,7 @@ export const dynamic = 'force-dynamic';
 //
 // "YES" only ever gets a reply pointing back to the app — see the scoping
 // note in lib/linq/client.ts for why a text message can't complete a
-// Prava purchase.
+// Razorpay purchase.
 // ─────────────────────────────────────────────────────────────
 
 interface InboundEvent {

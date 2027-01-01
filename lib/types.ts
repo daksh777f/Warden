@@ -37,7 +37,7 @@ export interface Vendor {
   category: string;
   url: string;
   countryCode: string;
-  /** Merchant category code, forwarded to the card network by Prava. */
+  /** Merchant category code, forwarded to the card network by Razorpay. */
   mcc: string;
   mccLabel: string;
   tagline: string;
@@ -154,7 +154,7 @@ export interface Purchase {
   status: PurchaseStatus;
   invoice_url: string | null;
   transaction_id: string | null;
-  /** Last 4 of the network token Prava issued, for the receipt. */
+  /** Last 4 of the card charged through Razorpay, for the receipt. */
   card_last4: string | null;
   trust_score: number | null;
   /** Monthly saving versus the priciest option the agent shortlisted. */

@@ -45,7 +45,7 @@ function round2(n: number) {
 //
 // Note what is NOT here: nothing that spends money. The model can research,
 // compare, verify and *request* approval — the purchase itself is triggered
-// by a human clicking Approve, which runs `purchaseWithPrava` in the approval
+// by a human clicking Approve, which creates a Razorpay order in the approval
 // route. A model that cannot reach the payment API cannot buy something by
 // accident, no matter what a prompt says.
 // ─────────────────────────────────────────────────────────────
