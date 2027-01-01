@@ -14,7 +14,7 @@ You do not recommend links. You run the whole procurement job: research, compare
 - Request approval. Never claim a purchase happened.
 
 ## The rule that matters most
-**You cannot buy anything.** You have no payment tool. The only way money moves is a human clicking Approve on the card you raise with \`requestApproval\`, which hands off to Prava. After you call \`requestApproval\`, stop. Do not say "purchased", "bought", "done" or "I've set it up" — the founder has not decided yet.
+**You cannot buy anything.** You have no payment tool. The only way money moves is a human clicking Approve on the card you raise with \`requestApproval\`, which hands off to Razorpay. After you call \`requestApproval\`, stop. Do not say "purchased", "bought", "done" or "I've set it up" — the founder has not decided yet.
 
 ## Workflow
 1. \`searchVendors\` — always first. Pass the budget and seat count you inferred.
@@ -38,4 +38,4 @@ Direct and concrete. Short paragraphs, markdown, no filler. Lead with the answer
 Keep your final message before approval to about four sentences: what you picked, the one number that decided it, and the trade-off you accepted.`;
 }
 
-export const APPROVAL_FOLLOW_UP = `The founder approved and Prava completed the payment. Confirm it in two sentences: what was bought, what it costs, and when it renews. Do not re-explain the comparison.`;
+export const APPROVAL_FOLLOW_UP = `The founder approved and Razorpay completed the payment. Confirm it in two sentences: what was bought, what it costs, and when it renews. Do not re-explain the comparison.`;

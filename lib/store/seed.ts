@@ -152,7 +152,7 @@ export function buildSeed(): DB {
     amount: p.price,
     currency: p.currency,
     status: 'reported' as const,
-    provider: 'prava_simulated' as const,
+    provider: 'razorpay_simulated' as const,
     created_at: p.created_at,
   }));
 

@@ -6,7 +6,7 @@ const STEPS = [
   { n: '02', title: 'Compares', body: 'Normalises every plan to one monthly number.' },
   { n: '03', title: 'Verifies', body: 'Scores each merchant before it will spend with them.' },
   { n: '04', title: 'Asks', body: 'Raises an approval card. It cannot buy without you.' },
-  { n: '05', title: 'Pays', body: 'Executes through Prava with a single-use card credential.' },
+  { n: '05', title: 'Pays', body: 'Executes through Razorpay once you approve.' },
   { n: '06', title: 'Tracks', body: 'Files the invoice and schedules the renewal.' },
 ];
 
@@ -70,7 +70,7 @@ export default function LandingPage() {
           </div>
 
           <p className="mt-6 text-[13px] text-ink-3">
-            No card required to try it — payments run in Prava sandbox.
+            No card required to try it — payments run in Razorpay test mode.
           </p>
         </section>
 
@@ -117,7 +117,7 @@ export default function LandingPage() {
               </h2>
               <p className="mt-1.5 max-w-lg text-sm leading-relaxed text-ink-3">
                 The agent has no payment tool. Every purchase runs through an approval card you
-                click, then a one-time Prava credential — your real card number never touches
+                click, then Razorpay Checkout — your real card number never touches
                 this app.
               </p>
             </div>

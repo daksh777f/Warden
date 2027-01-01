@@ -229,7 +229,7 @@ export function ChatPanel() {
     [router, send],
   );
 
-  // ── Approval → Prava ──────────────────────────────────────
+  // ── Approval → Razorpay ─────────────────────────────────────
 
   const approve = useCallback(async (approval: Approval, price?: number) => {
     setApprovalStates((prev) => ({ ...prev, [approval.id]: 'working' }));

@@ -16,7 +16,7 @@ import { formatMoney, id, sleep } from '@/lib/utils';
 //
 // Runs when OPENAI_API_KEY is absent, and as a rescue if the model call
 // fails before producing anything. It drives the *same* tools in the same
-// order and emits the same events, so the UI and the approval → Prava path
+// order and emits the same events, so the UI and the approval → Razorpay path
 // are identical either way. A hackathon demo should not be one API outage
 // away from a blank screen.
 // ─────────────────────────────────────────────────────────────
